@@ -2,11 +2,13 @@
 
 ## Quick start
 
-From the `wallet-api/` directory, this single command creates a virtual environment, installs dependencies, and starts the API:
+From the `wallet-api/` directory, start the API with:
 
 ```sh
-python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt && .venv/bin/uvicorn app.main:app --reload
+./run.sh
 ```
+
+The script creates `.venv` if needed, installs requirements, and starts Uvicorn.
 
 The API is available at `http://127.0.0.1:8000`. Interactive documentation is at `/docs`; `GET /health` does not require an idempotency key.
 
